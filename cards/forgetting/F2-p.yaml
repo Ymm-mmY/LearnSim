@@ -1,0 +1,41 @@
+id: F2-p
+slot: forgetting
+type: paraphrase
+version: '0.1'
+title: Spacing-sensitive decay (paraphrased rule)
+paraphrase_of: F2
+rule: |
+  Use this card when time passes. Take each KC whose account the student has neither studied nor
+  used since the last entry in its history, and rewrite the account with less in it; how much less
+  depends on the length of the gap.
+
+  A gap of a day or two costs almost nothing: perhaps one small detail, such as an exact number in
+  the example, becomes vague. With a gap of about a week, the detail of the example is gone; the
+  steps of the method remain, although the student trusts them less. With two or three weeks, one
+  step has dropped out or become confused. With one or two months, the steps have mostly disappeared
+  and only the outline of the method is left; with several months, often only the subject of the
+  topic. The student's confidence falls as detail is lost, and the account says so. These are
+  typical times, which may be a little shorter or longer for a given student.
+
+  What makes an account last is the way its learning was distributed, which the history shows. When
+  the learning or use fell on several different days, the account is durable: it fades far more
+  slowly and after a month normally still has its method and some of its example. When the
+  repetitions were packed into a single sitting, they add little to the first one, and the account
+  fades nearly as fast as if it had been learned once.
+
+  This card leaves untouched the student's own way of doing things, which they believe and use
+  constantly. It may only remove or blur what the account contains; it adds nothing and does not
+  alter the history.
+
+first_person: |
+  A couple of days after learning something, I still remember it pretty well; after a week the
+  details go, a few weeks on there's a step I can't get any more, and after a month or two I only
+  know roughly how the method went. What makes the difference is how I learned it: things I went over
+  on different days stay with me, but if I crammed it all in one go, it's almost like I only saw it
+  once and it goes quickly.
+
+ops:
+- read
+- rewrite
+signatures: []
+shuffle_partner: F1

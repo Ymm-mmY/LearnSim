@@ -1,0 +1,23 @@
+id: F0
+slot: forgetting
+type: neutral
+version: "0.1"
+title: No forgetting
+theory: null
+
+rule: |
+  This card applies when time passes. Time passing does not change what the student remembers:
+  every account stays exactly as it is, however long it has gone unused and however often or
+  rarely it was learned.
+
+  Nothing is removed, blurred or added, and the history is left unchanged.
+
+first_person: |
+  Once I've learned something, I keep it exactly as it is, however long it's been since I last
+  used it.
+
+ops: [read]
+signatures:
+  - id: S_flat
+    expect: Accounts do not change over time.
+shuffle_partner: F1

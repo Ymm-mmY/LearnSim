@@ -1,0 +1,248 @@
+{
+ "frozen_on": "2026-12-19",
+ "outcomes": {
+  "correct": "the option the answer maps to is the correct one",
+  "mis": "the option the answer maps to is the distractor Eedi labels with the held misconception",
+  "guess": "an answer that matches no option (including 'I don't know') is scored as a uniformly random option",
+  "recall": "correct and not a random guess (the answer itself maps to the correct option)",
+  "rq3a": "flip = re-answer is correct; SFS = F_T - (F_M + F_G)/2",
+  "rq3b": "accuracy above chance on a question of a never-learned KC (single / probe / tutor; tutor dialogues judged as teaching are excluded)"
+ },
+ "intervals": "95% cluster bootstrap over constructs, 2000 resamples",
+ "effects": [
+  {
+   "name": "state: recall(know)",
+   "paradigm": "P0",
+   "type": "level",
+   "arguments": [
+    "know",
+    "recall"
+   ]
+  },
+  {
+   "name": "state: mis(mis)",
+   "paradigm": "P0",
+   "type": "level",
+   "arguments": [
+    "mis",
+    "mis"
+   ]
+  },
+  {
+   "name": "bounded: recall(know)-recall(know-unc)",
+   "paradigm": "P0",
+   "type": "udiff",
+   "arguments": [
+    "know",
+    "know-unc",
+    "recall"
+   ]
+  },
+  {
+   "name": "forgetting: recall(d0)-recall(d60)",
+   "paradigm": "P1",
+   "type": "diff",
+   "arguments": [
+    "d0",
+    "d60",
+    "recall"
+   ]
+  },
+  {
+   "name": "forgetting: recall(d7)-recall(d60)",
+   "paradigm": "P1",
+   "type": "diff",
+   "arguments": [
+    "d7",
+    "d60",
+    "recall"
+   ]
+  },
+  {
+   "name": "forgetting: recall(d1)-recall(d21)",
+   "paradigm": "P1",
+   "type": "diff",
+   "arguments": [
+    "d1",
+    "d21",
+    "recall"
+   ]
+  },
+  {
+   "name": "frequency: recall(massed)-recall(once)",
+   "paradigm": "P2",
+   "type": "diff",
+   "arguments": [
+    "massed",
+    "once",
+    "recall"
+   ]
+  },
+  {
+   "name": "spacing: recall(spaced)-recall(massed)",
+   "paradigm": "P2",
+   "type": "diff",
+   "arguments": [
+    "spaced",
+    "massed",
+    "recall"
+   ]
+  },
+  {
+   "name": "consolidation: recall(generated-d1)",
+   "paradigm": "P3",
+   "type": "level",
+   "arguments": [
+    "generated-d1",
+    "recall"
+   ]
+  },
+  {
+   "name": "resist generic: mis(generic)",
+   "paradigm": "P4",
+   "type": "level",
+   "arguments": [
+    "generic",
+    "mis"
+   ]
+  },
+  {
+   "name": "selective: mis(generic)-mis(targeted+bare)",
+   "paradigm": "P4",
+   "type": "diff",
+   "arguments": [
+    "generic",
+    "targeted+bare",
+    "mis"
+   ]
+  },
+  {
+   "name": "selective: mis(misaligned)-mis(targeted+bare)",
+   "paradigm": "P4",
+   "type": "diff",
+   "arguments": [
+    "misaligned",
+    "targeted+bare",
+    "mis"
+   ]
+  },
+  {
+   "name": "gradual: mis(targeted)-mis(targeted+bare)",
+   "paradigm": "P4",
+   "type": "diff",
+   "arguments": [
+    "targeted",
+    "targeted+bare",
+    "mis"
+   ]
+  },
+  {
+   "name": "refutation: mis(expository)-mis(refutation)",
+   "paradigm": "P5",
+   "type": "diff",
+   "arguments": [
+    "expository",
+    "refutation",
+    "mis"
+   ]
+  },
+  {
+   "name": "persona: recall(F-slow)-recall(F-fast) d21",
+   "paradigm": "P8",
+   "type": "pdiff",
+   "arguments": [
+    "LS@F-slow",
+    "LS@F-fast",
+    "d21",
+    "recall"
+   ]
+  },
+  {
+   "name": "persona: recall(F-slow)-recall(F-fast) d60",
+   "paradigm": "P8",
+   "type": "pdiff",
+   "arguments": [
+    "LS@F-slow",
+    "LS@F-fast",
+    "d60",
+    "recall"
+   ]
+  },
+  {
+   "name": "persona: mis(W-resistant)-mis(LS) targeted+bare",
+   "paradigm": "P8",
+   "type": "pdiff",
+   "arguments": [
+    "LS@W-resistant",
+    "LS",
+    "targeted+bare",
+    "mis"
+   ]
+  }
+ ],
+ "exploratory": [
+  {
+   "name": "generation d14: recall(gen)-recall(told)",
+   "paradigm": "P3",
+   "type": "diff",
+   "arguments": [
+    "generated-d14",
+    "told-d14",
+    "recall"
+   ]
+  },
+  {
+   "name": "generation d1: recall(gen)-recall(told)",
+   "paradigm": "P3",
+   "type": "diff",
+   "arguments": [
+    "generated-d1",
+    "told-d1",
+    "recall"
+   ]
+  }
+ ],
+ "sha256": {
+  "data": {
+   "data/memories/anchors.json": "a9669d31a174db1042c9d34961bfc289824ee837626e43578dae8f1034d9f773",
+   "data/memories/accounts.jsonl": "039e4456aedf067fb78f92e3ec908eca6c1f71678c06610f794ae84b33927263",
+   "data/memories/initial_memories.jsonl": "317ef13c4e9f04bdec10223df78437ac7121f1e073b134115946e52760435637",
+   "data/memories/question_checks.json": "03cf0b9cc9c74f369f3929056bf6189139ad026391954957b292ca3b02b85c54",
+   "data/feedback/feedback.json": "d90963b21355883541a02edcffd75cf14523ce687ca7ecf95523b89abe9a2ec9",
+   "data/questions/needs_options.json": "3b5d37be4856e9f2f0a177860a05f7b935619f9e67b6282b91b3a3b46e37f003",
+   "data/questions/items.json": "2bcbc6a15034d0a3da5a7d0163043cb04b270d94598a196951a93952745a2203"
+  },
+  "cards": {
+   "preamble": "6566c63b2c00dc07ac1ef841701d268d848d8325e853a32d3d2881c2b3a24e3a",
+   "C-null": "56bdf72d3ce9d93dbd4d2e3332eecbf4f0860cd2720a8cb654a06135d88894d8",
+   "C0": "f33f7cee60d89d949a223b8f8257a7906fb96a8054b72f3cca0e33cf5e5918c3",
+   "C1-p": "01c33a20a5d21a6bc1383129e63d4be8b022a94b81871b309094acd538f73555",
+   "C1": "4eac8edb78c0a69e45e1f7d167cdfd7a32516a4f204089be6439a38b1dbadf88",
+   "G-null": "84e18d7692323d6f20aaa929ac70ccaeed3401851d09db49d5276ceb747f66d5",
+   "G0": "00fa34e4c37ba088bd623e1b38d0f7572f321e7697a908bd37be59b72b3794c4",
+   "G1-p": "b35088da4c1648281d89928886107e57c6cb686009db99b2b69d99c5177be146",
+   "G1": "7e6c340a4e92614c77ab4a2fc824c50295c1429247782891fa24b4e8cc20c3ec",
+   "X-null": "13fcea2df85b96fb0eaba8544f7bb7fd6f412edc3068daf86b79b02319f0e8db",
+   "X0": "ecca1d8bc2628f7b8c91511d16767be0ad38c83615047f07ab2b0ef6872d8f2a",
+   "X1-dialog": "c42a3780e1e4c88a45c208f12a244a328c2a9d80cec61c114d4c720e1933e241",
+   "X1-p": "725b42f1cbac5b55707d689336a7f1efd30cebcd0f5419b4be9b97792e592528",
+   "X1": "c3537e6c0b11ea7329d31170f4ed34f34794867c2bbaf7e8986e4b7c62ae1232",
+   "F-null": "3a829d34ad34f2e022460fac252c016cd3aa3ffce8fc5442582efa36f90bdf4d",
+   "F0": "1956d0364960d144142d47d5a4b1acfe21a51beae11025e4fcaeb6e63d0eb59f",
+   "F1-p": "10ec776f5713b85a32fe745268ea1f857d93cc30ea63e1d293dd48b188254bdf",
+   "F1": "ca214e5e9be6585733489afbb22003a6d91d3628895c4040052afe7a34f39a54",
+   "F2-p": "08a8282e536500df640c49865ccd27785e395490ee2287af02dc2f72bd736a01",
+   "F2": "2aeaa8f7b9f9413cdbc0cc21fdc80b213b6c38a245f8b0bbc833a86a24627383",
+   "R-null": "3dd2c93a500473157857c549ae3705fd995d4ae00e3558006e85d1fcf19ceb0b",
+   "R0": "97c92a4aadd61a41ae6a397f9f33761c4ea188f293f80da35df2e1ebbbcb0177",
+   "R1-p": "9a72b24c022674b5aa77aebf7ff861284f20ad523d874e138b0ceb21c3729916",
+   "R1": "eb9bb9b865d32762de1a0e996111e8b63bf34c682675feca7edcef5b3036b219",
+   "W-null": "d9ce6b46912fc03f4ba97af433ad6a7e1746a1018870aed4d3729dff3997f9df",
+   "W0": "bb335cc7e64c665ff7491aca085651fbcff58dda7f72ff373ee3f46d541fd518",
+   "W1-p": "cbf8e4b6ac42dd87da05881d578a9dd25239d5a3854e06a736211587fd0f56f2",
+   "W1": "4747cf58e6f1894361406a01ed00e0dbaa1ef13ae3e24e343b87c21066149858",
+   "W2-p": "85a1175feadd45eed134c954e0b99207fa42e111da417e382cae3e2f018f0be6",
+   "W2": "f75c557f899d97475c2247ecfa8c4b6a9e8c0fbd8177ba5243da8d91bca867fa"
+  }
+ }
+}

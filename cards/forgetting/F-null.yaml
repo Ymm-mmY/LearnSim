@@ -1,0 +1,12 @@
+id: F-null
+slot: forgetting
+type: "null"
+version: "0.1"
+title: Null forgetting card
+theory: null
+rule: |
+  Apply the forgetting mechanism: time has passed.
+first_person: null
+ops: [read, rewrite]
+signatures: []
+shuffle_partner: null

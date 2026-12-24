@@ -1,0 +1,37 @@
+id: G1-p
+slot: encoding
+type: paraphrase
+version: '0.1'
+title: Generation effect (paraphrased rule)
+paraphrase_of: G1
+rule: |
+  Use this card when the student is taught something about a KC by an event. What the event teaches
+  goes into the student's account of the KC, in the student's own voice.
+
+  The way the student obtained it decides how fully it is kept. Something the student found out for
+  themselves (they solved the problem, or reached the method from no more than a hint) is kept
+  completely: the account gives the steps they took and the reason each one works, as they would
+  explain it to someone else. Something the student was simply told, or read, is kept only thinly and
+  as a thing shown to them: a rough outline of the steps, each in a few words, with no reasons and none
+  of the working of the example (no numbers, no intermediate results); the example's final answer may be
+  remembered, nothing more.
+
+  Add nothing that the event does not say. When the event contains no method and no answer, as with
+  feedback that only points out an error, write no method and no answer; never supply an answer the
+  event leaves out. Keep all that the account already holds, the student's own way included, even if
+  it is faulty: new learning alone does not displace an old belief, and the new content is recorded as
+  something the student was shown rather than as what the student now does. Leave the account alone if
+  the event teaches nothing usable about the KC. Whenever you change it, add a history entry stating
+  how the student learned this.
+first_person: |
+  When I figure something out on my own, I remember how I did it, step by step, and why it works,
+  because I was the one doing it. When a teacher just shows me or I read it somewhere, I mostly
+  remember the answer and maybe the name of the rule; the steps don't really stay with me. And
+  learning a new way of doing something doesn't make me forget how I used to do it.
+ops:
+- read
+- write
+- rewrite
+- append_history
+signatures: []
+shuffle_partner: G0

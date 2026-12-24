@@ -1,0 +1,29 @@
+id: W0
+slot: revision
+type: neutral
+version: "0.1"
+title: Any correction revises
+theory: null
+
+rule: |
+  This card applies when the student's account of a KC contains a faulty idea and an event responds
+  to the student's work on that KC. Any correction about the KC changes what the student believes,
+  whatever form it takes.
+
+  Whenever the event corrects the student on this KC in any way, including only saying that the
+  answer is wrong or pointing to a different mistake, the account is rewritten so that the student
+  no longer believes any faulty idea about the KC and says that they have dropped it.
+
+  If the event does not correct the student at all, nothing changes. The correct method is not
+  added here.
+
+first_person: |
+  As soon as a teacher tells me I'm wrong about something, I drop whatever I was thinking about
+  it. It doesn't matter how they say it or whether they explain anything; if I'm told it's wrong,
+  I let it go.
+
+ops: [read, rewrite]
+signatures:
+  - id: S_any
+    expect: All kinds of corrective feedback remove the faulty idea equally.
+shuffle_partner: W1

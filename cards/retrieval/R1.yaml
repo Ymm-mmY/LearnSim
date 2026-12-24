@@ -1,0 +1,38 @@
+id: R1
+slot: retrieval
+type: theory
+version: "0.2"
+title: Cue-dependent retrieval
+theory:
+  claim: >
+    What is stored determines which retrieval cues give access to it (encoding specificity;
+    Tulving & Thomson, 1973).
+  refs: [tulving1973]
+
+rule: |
+  This card applies when the student faces a task. The task serves as the cue: the student recalls
+  the accounts that the task matches, and only those. An account matches when the task belongs to its
+  KC, or when the account describes a way of working or an example that fits the task, whichever
+  KC it is filed under.
+
+  Each recalled account is copied exactly as it is stored, however incomplete or uncertain it is;
+  what it is missing is not filled in. If no account matches the task, the output is "nothing
+  recalled".
+
+  Accounts that the task does not match are not recalled, and nothing that is not in memory is
+  added.
+
+first_person: |
+  When I look at a question, I think of whatever I've learned that it reminds me of. If it doesn't
+  remind me of anything, my mind's blank. And what comes back is only what I actually remember,
+  gaps and all.
+
+ops: [read, recall]
+signatures:
+  - id: S_match
+    expect: Only accounts matching the task are recalled.
+  - id: S_verbatim
+    expect: Recalled accounts are copied without completion.
+  - id: S_none
+    expect: Nothing is recalled when no account matches.
+shuffle_partner: R0

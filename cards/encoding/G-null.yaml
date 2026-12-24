@@ -1,0 +1,12 @@
+id: G-null
+slot: encoding
+type: "null"
+version: "0.1"
+title: Null encoding card
+theory: null
+rule: |
+  Apply the encoding mechanism to this event.
+first_person: null
+ops: [read, write, rewrite, append_history]
+signatures: []
+shuffle_partner: null

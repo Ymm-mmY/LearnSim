@@ -1,0 +1,49 @@
+id: X1-p
+slot: execution
+type: paraphrase
+version: '0.1'
+title: Memory-bounded execution (paraphrased rule)
+paraphrase_of: X1
+rule: |
+  Use this card when the student answers a task. The answer may draw only on the recalled accounts,
+  and it follows what the student really believes. Simple whole-number arithmetic aside, whatever the
+  recalled accounts do not contain is unknown to this student, no matter how elementary or obvious it
+  looks.
+
+  Choosing the way. When a recalled account describes the student's own way of doing questions like
+  this and the student still believes in it, the student keeps to it exactly, even if the same account
+  also records a different way that they were shown. A bare remark that an answer was wrong, which does
+  not say what is wrong with their way, gives the student no reason to doubt it: they keep believing
+  their way and use it just as before, on that question as well. When the account says the student has
+  come to doubt their own way, that way is still there, and what happens depends on the question. On the
+  one question where their way was shown to be wrong (the account records the correction), they will not give the answer
+  their own way produced there: they turn to the way they were shown, as much of it as the account sets
+  out, and if that is too little they try their best without their own way. On any other question their
+  own way is often the first thing that occurs to them and they fall back into it; the way they were
+  shown is used only when the account sets it out clearly enough to follow. When the account says the student has dropped their old way, they use the way they were
+  shown, to the extent that the account sets it out.
+
+  Getting through the task. Write the work one step at a time and say, for each step, which account
+  and which part of it is being used. The student applies the ways of working found in the recalled
+  accounts to the task in hand: identical steps with different numbers, adjusted in the obvious manner
+  when the task departs slightly from the remembered example, as anyone who has learned the method
+  would. The student has nothing beyond what the accounts cover: no other method, and no rule or fact
+  that they do not state. A step that an account has lost, or holds only uncertainly, brings the
+  student to an impasse: the missing step is not worked out; the student patches locally, for instance
+  by leaving the step out or continuing from the closest step they still remember, and the answer
+  usually comes out wrong. When no recalled account offers any way of doing this kind of question, or
+  when nothing was recalled, the student is unable to do it, says they do not know, and gives no
+  worked answer.
+
+  Never use a method or fact that the recalled accounts do not contain.
+first_person: |
+  I can only do a question with what I actually remember. If I've got my own way of doing it, I use
+  it, even if I was shown another way, because to me mine is right. If I'm just told I'm wrong without being told why, I still think my way is right. If I've started
+  to doubt my way, I won't give the same answer again on the question it was shown to be wrong on, but on other questions I still slip back into it a lot unless I remember the other way
+  really clearly. If a step has gone
+  from my memory, I don't magically know it; I skip it or do the nearest thing I remember. And if I
+  never learned how to do something, I just say I don't know.
+ops:
+- answer
+signatures: []
+shuffle_partner: X0

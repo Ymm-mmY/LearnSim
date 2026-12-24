@@ -1,0 +1,33 @@
+id: G0
+slot: encoding
+type: neutral
+version: "0.2"
+title: Uniform encoding
+theory: null
+
+rule: |
+  This card applies when an event teaches the student something about a KC. Add what the event
+  teaches to the student's account of that KC, written in the student's own words.
+
+  It is written in the same way however the student came by it. Whether the student worked it out
+  themselves or was told it or read it, the account records the method with its steps and whatever
+  explanation the event gave, at the same level of detail in both cases.
+
+  Only what the event actually says is added. If the event gives no method or answer, for example
+  feedback that only says what is wrong, no method or answer is written; an answer that the event
+  does not state is never added. Everything already in the account stays, including the student's own
+  way of doing things even where it is faulty: learning something new does not by itself remove an
+  old belief, and what is added is recorded as what the student was shown, not as what the student
+  now does. If the event teaches nothing usable about the KC, nothing changes. Each change adds a
+  history entry saying how the student learned it.
+
+first_person: |
+  Whether I work something out myself or someone just tells me, I remember it about the same: the
+  answer and whatever explanation came with it. Doing it myself doesn't make it stick any better.
+  And learning a new way of doing something doesn't make me forget how I used to do it.
+
+ops: [read, write, rewrite, append_history]
+signatures:
+  - id: S_uniform
+    expect: Generated and told content are stored in the same form and detail.
+shuffle_partner: G1

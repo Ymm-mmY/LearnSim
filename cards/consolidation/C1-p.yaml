@@ -1,0 +1,21 @@
+id: C1-p
+slot: consolidation
+type: paraphrase
+version: '0.1'
+title: End-of-session consolidation (paraphrased rule)
+paraphrase_of: C1
+rule: |
+  Use this card when a session ends. All items that are in short-term memory go to long-term memory.
+
+  Only the place where an item is kept changes: its account and its history remain exactly as they
+  were.
+
+  Items that were already in long-term memory are left as they are.
+first_person: |
+  Whatever I learned in a lesson, I take with me when the lesson ends, just as I had it at the end
+  of the lesson.
+ops:
+- read
+- move
+signatures: []
+shuffle_partner: C0

@@ -1,0 +1,20 @@
+id: C0
+slot: consolidation
+type: neutral
+version: "0.2"
+title: No consolidation
+theory: null
+
+rule: |
+  This card applies at the end of a session. No item is moved to long-term memory: what was learned
+  in this session is not kept beyond it.
+
+  Items already in long-term memory are not affected, and no account is changed.
+
+first_person: |
+  What I pick up in a lesson is gone once the lesson is over; only what I already knew stays with
+  me.
+
+ops: [read]
+signatures: []
+shuffle_partner: C1

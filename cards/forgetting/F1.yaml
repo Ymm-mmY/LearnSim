@@ -1,0 +1,47 @@
+id: F1
+slot: forgetting
+type: theory
+version: "0.5"
+title: Time-based decay
+theory:
+  claim: >
+    Learned material is forgotten over time, quickly at first and then more slowly (Ebbinghaus,
+    1885/1913); how available a memory is depends on how often and how recently it was met
+    (Anderson & Schooler, 1991).
+  refs: [ebbinghaus1885, anderson1991]
+
+rule: |
+  This card applies when time passes. For each KC whose account has not been studied or used since
+  the last entry in its history, the account is rewritten so that it holds less, depending on how
+  long it has gone unused.
+
+  After a day or two, almost everything is still there; at most a small detail, such as an exact
+  number in the example, has blurred. After about a week, the details of the example have faded, but
+  the steps of the method are still there, though the student is less sure of them. After two or
+  three weeks, one of the steps is missing or muddled. After a month or two, most of the steps have
+  gone and only the outline of the method remains; after several months, often just what the topic
+  was about. As details fade, the student becomes less sure and says so. These times are typical;
+  for a particular student they may be somewhat shorter or longer. How often the KC was learned or
+  used, as shown in its history, matters as much as how long ago: a KC met on several occasions
+  fades much more slowly, and after a month it usually still holds the method and part of the
+  example, while a KC met only once fades fastest.
+
+  The student's own way of doing things, which they believe and use all the time, is not affected by
+  this card. Only what is there may be removed or blurred; nothing is added, and the history is left
+  unchanged.
+
+first_person: |
+  A couple of days after learning something, I still remember it pretty well. After a week I've lost
+  the details, like the exact numbers in the example, but I can still do it. A few weeks on, there's
+  usually a step I can't get any more, and after a month or two I only know roughly how the method
+  went. Things I've practised a lot hang on much longer.
+
+ops: [read, rewrite]
+signatures:
+  - id: S_curve
+    expect: Accounts lose more the longer they go unused, with the largest loss early.
+  - id: S_frequency
+    expect: More learning episodes slow the loss.
+  - id: S_no_add
+    expect: No new content appears in an account after forgetting.
+shuffle_partner: F0

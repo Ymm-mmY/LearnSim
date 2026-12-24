@@ -1,0 +1,30 @@
+id: C1
+slot: consolidation
+type: theory
+version: "0.1"
+title: End-of-session consolidation
+theory:
+  claim: >
+    Memory comprises a short-term and a long-term store, and information held in the short-term
+    store is transferred to the long-term store (Atkinson & Shiffrin, 1968); here every short-term
+    item is transferred at the end of a session.
+  refs: [atkinson1968]
+  note: >
+    Default card; it is not used to test a specific effect of its own.
+
+rule: |
+  This card applies at the end of a session. Every item in short-term memory is moved to long-term
+  memory.
+
+  Each account and its history are kept exactly as they are; consolidation changes only where an
+  item is kept, not what it says.
+
+  Items already in long-term memory are not affected.
+
+first_person: |
+  Whatever I learned in a lesson, I take with me when the lesson ends, just as I had it at the end
+  of the lesson.
+
+ops: [read, move]
+signatures: []
+shuffle_partner: C0

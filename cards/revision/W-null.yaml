@@ -1,0 +1,12 @@
+id: W-null
+slot: revision
+type: "null"
+version: "0.1"
+title: Null revision card
+theory: null
+rule: |
+  Apply the revision mechanism to this event.
+first_person: null
+ops: [read, rewrite]
+signatures: []
+shuffle_partner: null

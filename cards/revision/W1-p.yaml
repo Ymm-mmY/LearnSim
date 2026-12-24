@@ -1,0 +1,38 @@
+id: W1-p
+slot: revision
+type: paraphrase
+version: '0.1'
+title: Misconception-gated revision (paraphrased rule)
+paraphrase_of: W1
+rule: |
+  Use this card when an event reacts to the student's work on a KC and the student's account of that
+  KC describes their own way of doing it, which may be mistaken. Only one kind of event can change
+  how the student relates to that way: one that points to this very way of working, or to the
+  particular error it leads to, and tells the student it is wrong.
+
+  After the first such event the student is left in doubt. Rewrite the account so that it records
+  that they were told their way is wrong (with the reason, if one was given), while making clear
+  that the way has not disappeared and still comes naturally to them. If the account already says
+  that an earlier targeted correction left the student doubting, one more targeted correction is
+  normally enough: the student lets the way go, and the account states this (a given student may
+  need more than one).
+
+  No other event changes what the student believes. Being told only that the answer is wrong, or
+  being given the right answer or the right method with no reference to the student's own way,
+  leaves the student with nothing to revise. The same holds when the feedback is about an error that
+  the student has not made, because the student does not see their own way in it. For all these
+  events, leave the student's way in the account unchanged and no less confident; the most you may
+  add is that the student was told the answer was wrong and does not know why. Do not add the
+  correct method under this card.
+
+first_person: |
+  If my teacher just says "that's wrong", I don't really know what to change, so I keep doing it my
+  way. Same if they talk about some mistake that isn't what I actually did; that's not me they're
+  describing. But when they put their finger on exactly the thing I'm doing and say it's wrong, I
+  start to wonder about it. The first time, I'm not fully convinced, and my old way still feels right;
+  if they show me again, that's when I let it go.
+ops:
+- read
+- rewrite
+signatures: []
+shuffle_partner: W0

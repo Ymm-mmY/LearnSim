@@ -1,0 +1,12 @@
+id: X-null
+slot: execution
+type: "null"
+version: "0.1"
+title: Null execution card
+theory: null
+rule: |
+  Apply the execution mechanism: produce this student's answer.
+first_person: null
+ops: [answer]
+signatures: []
+shuffle_partner: null

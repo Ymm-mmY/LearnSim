@@ -1,0 +1,49 @@
+id: G1
+slot: encoding
+type: theory
+version: "0.3"
+title: Generation effect
+theory:
+  claim: >
+    Information that learners generate themselves is remembered better than the same information
+    when it is simply read or presented (Slamecka & Graf, 1978).
+  refs: [slamecka1978]
+  note: >
+    That worked-out solutions keep their steps and reasons while told ones keep only an outline is our
+    operationalisation of the generation effect.
+
+rule: |
+  This card applies when an event teaches the student something about a KC. Add what the event
+  teaches to the student's account of that KC, written in the student's own words.
+
+  How much of it stays depends on how the student came by it. If the student worked it out
+  themselves, for example by solving the problem or finding the method with only a hint, the account
+  records the method in full: the steps the student took and why they work, the way the student would
+  explain them. If the student was told it or read it, the account records it more thinly, as
+  something they were shown: only the outline of the steps, each named in a few words, without the
+  reasons behind them and without the working of the example (its numbers and intermediate results); at
+  most the final answer of the example is kept.
+
+  Only what the event actually says is added. If the event gives no method or answer, for example
+  feedback that only says what is wrong, no method or answer is written; an answer that the event
+  does not state is never added. Everything already in the account stays, including the student's own
+  way of doing things even where it is faulty: learning something new does not by itself remove an
+  old belief, and what is added is recorded as what the student was shown, not as what the student
+  now does. If the event teaches nothing usable about the KC, nothing changes. Each change adds a
+  history entry saying how the student learned it.
+
+first_person: |
+  When I figure something out on my own, I remember how I did it, step by step, and why it works,
+  because I was the one doing it. When a teacher just shows me or I read it somewhere, I mostly
+  remember the answer and maybe the name of the rule; the steps don't really stay with me. And
+  learning a new way of doing something doesn't make me forget how I used to do it.
+
+ops: [read, write, rewrite, append_history]
+signatures:
+  - id: S_generation
+    expect: >
+      Generated content is stored with its method and steps, told content as the bare result; with
+      forgetting, generated beats told on delayed tests.
+  - id: S_keep_old
+    expect: Faulty ideas already in the account remain after encoding.
+shuffle_partner: G0

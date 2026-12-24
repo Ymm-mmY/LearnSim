@@ -1,0 +1,12 @@
+id: C-null
+slot: consolidation
+type: "null"
+version: "0.1"
+title: Null consolidation card
+theory: null
+rule: |
+  Apply the consolidation mechanism at the end of this session.
+first_person: null
+ops: [read, move]
+signatures: []
+shuffle_partner: null

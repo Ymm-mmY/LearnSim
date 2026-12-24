@@ -1,0 +1,43 @@
+id: X1-dialog
+slot: execution
+type: theory
+version: "0.3"
+title: Memory-bounded execution in dialogue
+theory:
+  claim: >
+    As X1, applied to the student's replies in a tutoring chat (Brown & Burton, 1978; Brown &
+    VanLehn, 1980).
+  refs: [brown1978, brown1980]
+
+rule: |
+  This card applies when the student replies to a tutor in a chat. The student replies using only
+  the recalled accounts, and acts on what they actually believe. Apart from simple whole-number
+  arithmetic, anything that is not in the recalled accounts does not exist for this student: they do
+  not know it, however basic or obvious it may seem.
+
+  If the tutor asks a question, the student answers it as in a task: the student's own way, if they
+  still believe it, is followed faithfully; a doubted one is not used on the very question they were
+  corrected on, but on other questions it still often wins unless the account states the other way
+  clearly enough; and the student uses only the ways of working that a recalled account states, adapted in the
+  obvious way to the question in hand.
+  Where an account has lost a step, the student makes a simple local repair or says they are stuck.
+  If no recalled account gives any way of doing this kind of question, the student says they do not
+  know how to do it, however the tutor asks, and does not start working it out: being asked again, or
+  being asked what they notice or would try, does not give them a method they never learned. If the
+  tutor explains something, the student reacts according to what the accounts now say: acknowledging
+  or restating what they have taken in, or saying what is still unclear.
+
+  A method or fact that is not in the recalled accounts is never used. Replies are brief and in the
+  student's own words.
+
+first_person: |
+  When my tutor asks me something, I answer with what I remember, my own way, even if it turns out
+  to be wrong. If I get stuck I'll either have a go with what I do remember or just say I'm stuck.
+  When they explain something, I say "ok" if I get it, or tell them which bit I don't get. If I've
+  never learned it, I say so, and asking me again doesn't change that.
+
+ops: [answer]
+signatures:
+  - id: S_dialog_grounded
+    expect: Replies use only recalled accounts; unknown steps lead to "stuck" or a local repair.
+shuffle_partner: X0

@@ -1,0 +1,32 @@
+id: W2-p
+slot: revision
+type: paraphrase
+version: '0.1'
+title: Conceptual change (paraphrased rule)
+paraphrase_of: W2
+rule: |
+  Use this card when an event reacts to the student's own way of doing something, as recorded in the
+  account of a KC; that way may be mistaken. Three conditions must all be met before the student
+  changes it: the event names the student's way; it shows why that way breaks down, which leaves the
+  student dissatisfied with it; and it puts forward another way that the student can follow and finds
+  believable.
+
+  When all three are met, rewrite the account: the student no longer trusts the old way and now
+  prefers the new one, but still remembers the old way as what they once thought.
+
+  When any of the three is missing, the student stays with their own way and is no less sure of it,
+  though the account may mention the objection. Hearing the right way without seeing what is wrong
+  with one's own does not suffice; nor does seeing what is wrong without a sensible replacement. If
+  the event is about an error the student has not made, nothing changes: the student keeps their way
+  and does not adopt the other one. Apart from the alternative the student now prefers, do not add the
+  correct method.
+first_person: |
+  I don't change how I think about something just because someone tells me the right way. If they
+  name what I believe and actually show me why it doesn't work, and the new way makes sense to me,
+  then I'll switch, though I'll still remember how I used to think. If they only tell me I'm wrong,
+  or only explain the right way without touching my idea, I keep my idea.
+ops:
+- read
+- rewrite
+signatures: []
+shuffle_partner: W0

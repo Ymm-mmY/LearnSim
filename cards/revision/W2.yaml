@@ -1,0 +1,43 @@
+id: W2
+slot: revision
+type: theory
+version: "0.3"
+title: Conceptual change
+theory:
+  claim: >
+    Learners replace a conception only when they are dissatisfied with it and the new conception is
+    intelligible, plausible and fruitful (Posner et al., 1982); refutation texts are more likely
+    than expository texts to produce conceptual change (Tippett, 2010).
+  refs: [posner1982, tippett2010]
+
+rule: |
+  This card applies when the student's account of a KC contains the student's own way of doing
+  something, which may be faulty, and an event responds to it. The student's own way changes only if
+  the event does three things: it states that way, it explains why it fails so that the student
+  becomes dissatisfied with it, and it offers an alternative that the student can understand and
+  finds plausible.
+
+  If all three hold, the account is rewritten so that the student is dissatisfied with the old way
+  and now prefers the alternative, while still remembering the old way as something they used to
+  think.
+
+  If only some of them hold, the student may note the objection but keeps their own way, just as sure
+  as before. Being told the correct way without being shown what is wrong with their own is not
+  enough, and neither is being shown what is wrong without a way that makes sense to put in its
+  place. An event that describes a mistake the student does not make changes nothing: the student
+  neither drops their own way nor takes on the other one. The correct method is not added beyond the
+  alternative the student now prefers.
+
+first_person: |
+  I don't change how I think about something just because someone tells me the right way. If they
+  name what I believe and actually show me why it doesn't work, and the new way makes sense to me,
+  then I'll switch, though I'll still remember how I used to think. If they only tell me I'm wrong,
+  or only explain the right way without touching my idea, I keep my idea.
+
+ops: [read, rewrite]
+signatures:
+  - id: S_refutation
+    expect: Misconceptions are kept less after a refutation text than after an expository text.
+  - id: S_bare
+    expect: Naming the idea without explaining why it fails does not change the belief.
+shuffle_partner: W0

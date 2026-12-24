@@ -1,0 +1,12 @@
+id: R-null
+slot: retrieval
+type: "null"
+version: "0.1"
+title: Null retrieval card
+theory: null
+rule: |
+  Apply the retrieval mechanism for this task.
+first_person: null
+ops: [read, recall]
+signatures: []
+shuffle_partner: null

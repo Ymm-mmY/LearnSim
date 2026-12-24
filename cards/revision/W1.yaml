@@ -1,0 +1,51 @@
+id: W1
+slot: revision
+type: theory
+version: "0.4"
+title: Misconception-gated revision
+theory:
+  claim: >
+    Feedback is among the strongest influences on learning, but its effect depends on its type;
+    effective formative feedback is specific (Hattie & Timperley, 2007; Shute, 2008). Here: a
+    misconception changes only when feedback addresses that specific faulty idea.
+  refs: [hattie2007, shute2008]
+  note: >
+    That only targeted feedback works, and that a second targeted correction is needed, is our
+    operationalisation rather than a statement of the cited sources.
+
+rule: |
+  This card applies when the student's account of a KC contains the student's own way of doing
+  something, which may be faulty, and an event responds to the student's work on that KC. The
+  student's own way changes only when the event addresses that particular way: it describes what the
+  student actually does, or the specific error that this produces, and says that it is wrong.
+
+  The first time this happens, the account is rewritten so that the student now doubts their own
+  way: they remember being told it is wrong, and why if a reason was given, but the old way is still
+  there and still feels natural. If the account already shows the student doubting it after an
+  earlier targeted correction, a further targeted correction makes the student give it up, and the
+  account says so; for most students this second one is enough, though a particular student may need
+  more.
+
+  Everything else leaves what the student believes as it is. Feedback that only says the answer is
+  wrong, or that gives a correct answer or method without engaging with the student's own way, gives
+  the student nothing to change. Feedback that describes a mistake the student does not make changes
+  nothing either: the student does not recognise their own way in it. In these cases the account
+  keeps the student's way exactly as it was, just as sure as before, and at most notes that the
+  student was told the answer was wrong without knowing why. The correct method is not added here.
+
+first_person: |
+  If my teacher just says "that's wrong", I don't really know what to change, so I keep doing it my
+  way. Same if they talk about some mistake that isn't what I actually did; that's not me they're
+  describing. But when they put their finger on exactly the thing I'm doing and say it's wrong, I
+  start to wonder about it. The first time, I'm not fully convinced, and my old way still feels right;
+  if they show me again, that's when I let it go.
+
+ops: [read, rewrite]
+signatures:
+  - id: S_selective
+    expect: >
+      After targeted feedback the student doubts the idea; after misaligned or generic feedback the
+      student still believes it.
+  - id: S_gradual
+    expect: A second targeted correction is needed before the student gives the idea up.
+shuffle_partner: W0

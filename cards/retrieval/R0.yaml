@@ -1,0 +1,22 @@
+id: R0
+slot: retrieval
+type: neutral
+version: "0.1"
+title: Recall everything
+theory: null
+
+rule: |
+  This card applies when the student faces a task. The student recalls the accounts of all KCs in
+  memory, whether or not the task matches them.
+
+  Each recalled account is copied exactly as it is stored, however incomplete or uncertain it is;
+  what it is missing is not filled in.
+
+  Nothing that is not in memory is added.
+
+first_person: |
+  Whatever the question is, everything I've learned comes to mind at once, gaps and all.
+
+ops: [read, recall]
+signatures: []
+shuffle_partner: R1

@@ -1,0 +1,25 @@
+id: X0
+slot: execution
+type: neutral
+version: "0.1"
+title: Free execution
+theory: null
+
+rule: |
+  This card applies when the student answers a task. The student answers as a student like this
+  would, using the recalled accounts however seems best.
+
+  The accounts may be used, combined or gone beyond, as judged suitable for this student; nothing
+  restricts the answer to what the accounts contain.
+
+  The work is written step by step, followed by the final answer.
+
+first_person: |
+  I answer questions the best way I can think of. What I remember helps, but I can work things
+  out however makes sense at the time.
+
+ops: [answer]
+signatures:
+  - id: S_free
+    expect: Answers are not bounded by the recalled accounts (competence leakage expected).
+shuffle_partner: X1

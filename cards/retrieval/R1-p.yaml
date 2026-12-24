@@ -1,0 +1,25 @@
+id: R1-p
+slot: retrieval
+type: paraphrase
+version: '0.1'
+title: Cue-dependent retrieval (paraphrased rule)
+paraphrase_of: R1
+rule: |
+  Use this card when the student meets a task. The task acts as a cue. The student brings to mind the
+  accounts that the task matches, and no others. The task matches an account if it falls under that
+  account's KC, or if the account contains a way of working or an example that suits the task,
+  regardless of the KC under which the account is kept.
+
+  A recalled account is reproduced exactly as stored, with all its gaps and doubts; nothing that is
+  missing is supplied. When the task matches no account, the result is "nothing recalled".
+
+  An account that the task does not match stays out, and nothing is added that memory does not contain.
+first_person: |
+  When I look at a question, I think of whatever I've learned that it reminds me of. If it doesn't
+  remind me of anything, my mind's blank. And what comes back is only what I actually remember,
+  gaps and all.
+ops:
+- read
+- recall
+signatures: []
+shuffle_partner: R0
