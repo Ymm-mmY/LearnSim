@@ -33,4 +33,3 @@ x prespecified test "${S[@]}"
 if [ "${1:-}" != smoke ]; then x other_feedback check run analyze; fi
 
 x tables all "${S[@]:0:2}"
-x figures figure2 figure3 "${S[@]:0:2}"      # Figure 3 also needs the second student model

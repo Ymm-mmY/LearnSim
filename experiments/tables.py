@@ -1,4 +1,4 @@
-"""The tables of the paper as Markdown, from the summaries of a run. Missing results are shown as "-".
+"""The results of a run as Markdown tables, from its summaries. Missing results are shown as "-".
 
 Usage: python -m experiments.tables rq1 state rq3 replication prespecified controls | all
 `replication` compares this run with a second one:  LEARNSIM_REPLICATION=glm-5.2 python -m experiments.tables replication

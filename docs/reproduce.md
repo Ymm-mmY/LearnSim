@@ -22,11 +22,10 @@
 | tutor dialogues, answers beyond the remembered method, operators | `python -m experiments.further not-covered tutor operators` |
 | forgetting in real students | `python scripts/assistments_forgetting.py <csv>` |
 
-Then build the tables and figures from the saved summaries:
+Then print the results as tables from the saved summaries:
 
 ```bash
 python -m experiments.tables all
-python -m experiments.figures figure2 figure3
 ```
 
 ## Second student LLM and second run
@@ -41,8 +40,8 @@ python -m experiments.rq3 judge-b analyze
 python -m experiments.prespecified test
 ```
 
-`experiments.tables` and `experiments.figures` compare the main run with the run named in `LEARNSIM_REPLICATION`
-(default `glm-5.2`). Unset both variables before you build them. The second run repeats RQ2 with new samples:
+`experiments.tables` compares the main run with the run named in `LEARNSIM_REPLICATION` (default `glm-5.2`). Unset both
+variables before you use it. The second run repeats RQ2 with new samples:
 
 ```bash
 LEARNSIM_SEED="|seed2" LEARNSIM_RUNS=seed2 python -m experiments.rq2 run analyze

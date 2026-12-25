@@ -98,7 +98,7 @@ LearnSim
 ├── learnsim/          the framework: cards, memory, operators, students, baselines, LLM client, judge
 ├── cards/             mechanism cards, one YAML file per card
 ├── data/              questions, initial memories, feedback messages
-├── experiments/       one module per experiment; tables.py and figures.py build the tables and figures
+├── experiments/       one module per experiment; tables.py prints the results
 ├── scripts/           construction of the data, and run_all.sh
 ├── prereg/            the effects fixed before the test run, with hashes of the frozen cards and data
 ├── docs/              framework, reproduction, blind annotation
@@ -117,7 +117,7 @@ bash scripts/run_all.sh               # the full test run
 
 Every command can be interrupted and repeated: finished units are skipped and replies are cached. Results are written to
 `runs/`, which is not part of this repository. [`docs/reproduce.md`](docs/reproduce.md) lists the command behind each
-table and figure, the replication with a second LLM, and the cost.
+experiment, the replication with a second LLM, and the cost.
 
 ## License
 
