@@ -1,9 +1,9 @@
-"""Further cells of Tables 2 and 3 and of Figure 2, run after the pre-specified test run with the same anchors, cards and
+"""Additional controls for RQ2 and RQ3, run after the pre-specified test run with the same anchors, cards and
 prompts. The cells are:
-  Table 2    C0 on recall and use of M; X0 one day after a lesson
-  Figure 2   B-prompt-free on frequency and spacing; F2 on forgetting
-  Table 3a   X0
-  Table 3b   W0 and the null revision card
+  states     C0 on recall and use of M; X0 one day after a lesson
+  effects    B-prompt-free on frequency and spacing; F2 on forgetting
+  RQ3 (a)    X0
+  RQ3 (b)    W0 and the null revision card
 
 Usage: python -m experiments.ablations run judge analyze      (after rq2 and rq3)
 """

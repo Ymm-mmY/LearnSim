@@ -1,4 +1,4 @@
-"""Do the effects last over long event sequences? (Figures 3b and 3c, Appendix "Accounts over long sequences")
+"""Do the effects last over long event sequences?
 
 40 test anchors, for LearnSim and all baselines:
   generic  holds M and receives eight generic messages over 45 days; test: use of M

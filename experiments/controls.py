@@ -1,4 +1,4 @@
-"""Why do the baselines miss the effects? Two controls on the six effects of Figure 2. (Appendix C)
+"""Why do the baselines miss the effects? Two controls on the six effects of RQ2.
 
   options  B-cardprompt and B-mem answer from the question stem alone, as LearnSim does.
   nomem    LearnSim without external memory: the same cards in the same order, one call each, but the student lives only
@@ -38,7 +38,7 @@ def label(student, suffix):
 
 
 def cells(student):
-    """All cells that these controls and the state checks of Table 2 need."""
+    """All cells that these controls and the state checks need."""
     out = {("P0", c, student) for c in ("know", "know-unc", "mis")} | {("P3", "generated-d1", student)}
     for name, card, other in SIX.values():
         p, _, (*conds, _) = DEFINITION[name]

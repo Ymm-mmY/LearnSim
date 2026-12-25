@@ -6,21 +6,21 @@
 
 ## Commands
 
-| Paper | Command |
+| Experiment | Command |
 |:--|:--|
-| Table 1, RQ1: card fidelity | `python -m experiments.rq1 run judge analyze --limit 30` |
-| Table 2, Figure 2, RQ2: effects | `python -m experiments.rq2 run judge analyze` |
-| Table 3a, RQ3: misconception faithfulness | `python -m experiments.rq3 run-a judge-a analyze` |
-| Table 3b, RQ3: competence leakage | `python -m experiments.rq3 run-b --protocols single,probe`<br>`python -m experiments.rq3 run-b --protocols tutor --limit 60`<br>`python -m experiments.rq3 judge-b analyze` |
-| later cells of Tables 2 and 3 and Figure 2 | `python -m experiments.ablations run judge analyze` |
-| Figure 3b and 3c: long sequences | `python -m experiments.long_sequences run judge analyze` |
-| Table 6: pre-specified effects | `python -m experiments.prespecified test`; second LLM and second run: see below |
-| Appendix B: judges | `python -m experiments.reliability judges`; blind annotation: see [annotation.md](annotation.md) |
-| Appendix C: options and external memory | `python -m experiments.controls run analyze` |
-| Appendix C: feedback by another model | `python -m experiments.other_feedback check run analyze` |
-| Appendix C: forced choice | `python -m experiments.further forced` |
-| further analyses: tutor dialogues, answers beyond the remembered method, operators | `python -m experiments.further not-covered tutor operators` |
-| further analyses: forgetting in real students | `python scripts/assistments_forgetting.py <csv>` |
+| RQ1: card fidelity | `python -m experiments.rq1 run judge analyze --limit 30` |
+| RQ2: effects | `python -m experiments.rq2 run judge analyze` |
+| RQ3: misconception faithfulness | `python -m experiments.rq3 run-a judge-a analyze` |
+| RQ3: competence leakage | `python -m experiments.rq3 run-b --protocols single,probe`<br>`python -m experiments.rq3 run-b --protocols tutor --limit 60`<br>`python -m experiments.rq3 judge-b analyze` |
+| RQ2 and RQ3: additional controls | `python -m experiments.ablations run judge analyze` |
+| RQ2: long sequences | `python -m experiments.long_sequences run judge analyze` |
+| RQ2: tests of the pre-specified effects | `python -m experiments.prespecified test`; second LLM and second run: see below |
+| reliability of the judges | `python -m experiments.reliability judges`; blind annotation: see [annotation.md](annotation.md) |
+| controls: hidden options, no external memory | `python -m experiments.controls run analyze` |
+| feedback by another model | `python -m experiments.other_feedback check run analyze` |
+| forced choice | `python -m experiments.further forced` |
+| tutor dialogues, answers beyond the remembered method, operators | `python -m experiments.further not-covered tutor operators` |
+| forgetting in real students | `python scripts/assistments_forgetting.py <csv>` |
 
 Then build the tables and figures from the saved summaries:
 
@@ -28,8 +28,6 @@ Then build the tables and figures from the saved summaries:
 python -m experiments.tables all
 python -m experiments.figures figure2 figure3
 ```
-
-Tables 4 and 5 describe the cards and the types of feedback and contain no results.
 
 ## Second student LLM and second run
 

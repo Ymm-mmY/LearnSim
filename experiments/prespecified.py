@@ -1,4 +1,4 @@
-"""Tests of all pre-specified differences (Table 6): for the student whose card predicts a difference, the estimate, its
+"""Tests of all pre-specified differences: for the student whose card predicts a difference, the estimate, its
 95% interval and the Holm-adjusted bootstrap p-value; for the control card, an equivalence test (90% interval within
 +-0.10). No new runs: reads the results of rq2.
 

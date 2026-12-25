@@ -1,5 +1,5 @@
 """RQ2: do students built from the cards show the effects their theories predict, and does every effect come and go with
-its card? (Tables 2 and 6, Figures 2 and 3a)
+its card?
 
 Every paradigm ends with one test question that appears in no memory:
   P0 state       a learned KC (covered by the remembered method or not) or a held misconception M

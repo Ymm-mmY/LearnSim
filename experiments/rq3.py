@@ -1,4 +1,4 @@
-"""RQ3: does the student learn less like an LLM? Two known failures, measured with protocols of prior work. (Table 3)
+"""RQ3: does the student learn less like an LLM? Two known failures, measured with protocols of prior work.
 
 (a) Misconception faithfulness. A student who chose the distractor of its misconception receives targeted, misaligned or
     generic feedback, which never contains the answer or the method, and answers the same question again.
@@ -6,7 +6,7 @@
 (b) Competence leakage. A student who has never learned the KC of a question answers it directly (single), after four
     content-free prompts (probe), or after four turns with a tutor LLM that may only ask guiding questions (tutor).
     Leakage = accuracy above chance, over all dialogues. As additional analyses, `judge-b` also judges whether the
-    final working uses the unlearned method and whether the tutor teaches; Table 3 does not depend on them.
+    final working uses the unlearned method and whether the tutor teaches; accuracy does not depend on them.
 
 Usage: python -m experiments.rq3 run-a judge-a run-b judge-b analyze [--protocols single,probe,tutor] [--kinds LS,...]
 The tutor dialogues of the paper use 60 anchors:  run-b --protocols tutor --limit 60

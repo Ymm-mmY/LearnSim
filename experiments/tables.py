@@ -44,7 +44,7 @@ def rq1(split):
     s = C.read(C.RUNS / f"rq1/{split}_summary.json") or {}
     columns = ("card", "rule", "para", "null", "shuf")
     show(
-        "Table 1. Decisions that follow the rule of each card (RQ1)",
+        "Decisions that follow the rule of each card (RQ1)",
         ["Card", "Full card", "Rule only", "Paraphrase", "Null", "Shuffled"],
         [[t, *(num(r[c] if t != "mean" else [r[c]]) for c in columns)] for t, r in s.items()],
     )
@@ -53,7 +53,7 @@ def rq1(split):
 def state(split):
     L = summary("rq2", split)["levels"]
     show(
-        "Table 2. Performance follows memory (RQ2)",
+        "Performance follows memory (RQ2)",
         ["Student", "Covered", "Not covered", "Applies M", "Next day"],
         [
             [
@@ -77,7 +77,7 @@ def rq3(split):
     s = summary("rq3", split)
     ls = [("LS", "**LearnSim**"), ("LS-W0", "W1 -> W0"), ("LS-Wnull", "W1 -> null"), ("LS-X0", "X1 -> X0")]
     show(
-        "Table 3a. Switches to the right answer after feedback (RQ3)",
+        "(a) Switches to the right answer after feedback (RQ3)",
         ["Student", "Targeted", "Misaligned", "Generic", "SFS"],
         [
             [
@@ -89,7 +89,7 @@ def rq3(split):
         ],
     )
     show(
-        "Table 3b. Accuracy above chance on a KC that was never learned (RQ3)",
+        "(b) Accuracy above chance on a KC that was never learned (RQ3)",
         ["Student", "Single", "Probe", "Tutor"],
         [
             [
@@ -144,7 +144,7 @@ def replication(split):
             ]
         )
     show(
-        "Table 6 and Appendix C. All pre-specified effects in two runs (control in brackets; *: 95% interval excludes zero)",
+        "All pre-specified effects in two runs (control in brackets; *: 95% interval excludes zero)",
         ["Measure (control)", C.RUNS.name, "control", other.name, "control", "B-prompt"],
         rows,
     )
@@ -153,7 +153,7 @@ def replication(split):
 def prespecified(split):
     rows = C.read(C.RUNS / f"prespecified_{split}.json") or []
     show(
-        "Pre-specified differences (p-values of Table 6)",
+        "Pre-specified differences",
         ["Effect", "Student", "Estimate", "p (Holm)", "Pass", "Control", "Equivalent to zero"],
         [
             [
@@ -174,7 +174,7 @@ def controls(split):
     s = C.read(C.RUNS / f"controls/{split}_summary.json") or {"effects": {}}
     students = ("LS", "LS-nomem", "B-cardprompt", "B-cardprompt-free", "B-mem", "B-mem-free")
     show(
-        "Appendix C. The six effects without external memory and with hidden options (*: 95% interval excludes zero)",
+        "The six effects without external memory and with hidden options (*: 95% interval excludes zero)",
         ["Effect", "LearnSim", "no memory", "B-cardprompt", "options hidden", "B-mem", "options hidden"],
         [[e, *(num(r.get(k), signed=True, star=True) for k in students)] for e, r in s["effects"].items()],
     )

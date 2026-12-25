@@ -1,4 +1,4 @@
-"""RQ1: are cards executed faithfully, and because the LLM reads them? (Table 1)
+"""RQ1: are cards executed faithfully, and because the LLM reads them?
 
 One card is applied once to a scenario whose rule-compliant outcome is known. For each theory card the LLM is given the
 full card, the rule only, a paraphrase, the null card, or the shuffled card (the neutral card of the same slot; F1 for
@@ -53,7 +53,7 @@ COLUMNS = ("card", "rule", "para", "null", "shuf")
 
 
 def given(theory, column):
-    """(card shown to the LLM, with its first-person text?) in a column of Table 1."""
+    """(card shown to the LLM, with its first-person text?) in a column of the table."""
     return {
         "card": (theory, True),
         "rule": (theory, False),
