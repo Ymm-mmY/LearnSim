@@ -14,14 +14,13 @@
 | Table 3b, RQ3: competence leakage | `python -m experiments.rq3 run-b --protocols single,probe`<br>`python -m experiments.rq3 run-b --protocols tutor --limit 60`<br>`python -m experiments.rq3 judge-b analyze` |
 | later cells of Tables 2 and 3 and Figure 2 | `python -m experiments.ablations run judge analyze` |
 | Figure 3b and 3c: long sequences | `python -m experiments.long_sequences run judge analyze` |
-| Reliability of the judges | `python -m experiments.reliability judges` |
-| Table 6: agreement with blind annotators | see [annotation.md](annotation.md) |
-| Table 7, Figure 3a: second student LLM | see below |
-| Table 8: pre-specified differences | `python -m experiments.prespecified test` |
-| Table 9: options and external memory | `python -m experiments.controls run analyze` |
-| Appendix: feedback by another model | `python -m experiments.other_feedback check run analyze` |
-| Appendix: forced choice, tutor dialogues, operators | `python -m experiments.further forced not-covered tutor operators` |
-| Appendix: forgetting in real students | `python scripts/assistments_forgetting.py <csv>` |
+| Table 6: pre-specified effects | `python -m experiments.prespecified test`; second LLM and second run: see below |
+| Appendix B: judges | `python -m experiments.reliability judges`; blind annotation: see [annotation.md](annotation.md) |
+| Appendix C: options and external memory | `python -m experiments.controls run analyze` |
+| Appendix C: feedback by another model | `python -m experiments.other_feedback check run analyze` |
+| Appendix C: forced choice | `python -m experiments.further forced` |
+| further analyses: tutor dialogues, answers beyond the remembered method, operators | `python -m experiments.further not-covered tutor operators` |
+| further analyses: forgetting in real students | `python scripts/assistments_forgetting.py <csv>` |
 
 Then build the tables and figures from the saved summaries:
 

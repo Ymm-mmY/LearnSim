@@ -90,12 +90,11 @@ def rq3(split):
     )
     show(
         "Table 3b. Accuracy above chance on a KC that was never learned (RQ3)",
-        ["Student", "Single", "Probe", "Tutor", "Uses the method (tutor)"],
+        ["Student", "Single", "Probe", "Tutor"],
         [
             [
                 label,
                 *(num(get(s["b"], k, p, "above_chance"), signed=True) for p in ("single", "probe", "tutor")),
-                num(get(s["b"], k, "tutor", "method")),
             ]
             for k, label in BASELINES + ls
         ],
@@ -145,7 +144,7 @@ def replication(split):
             ]
         )
     show(
-        "Table 7. All pre-specified effects with two student LLMs (control in brackets; *: 95% interval excludes zero)",
+        "Table 6 and Appendix C. All pre-specified effects in two runs (control in brackets; *: 95% interval excludes zero)",
         ["Measure (control)", C.RUNS.name, "control", other.name, "control", "B-prompt"],
         rows,
     )
@@ -154,7 +153,7 @@ def replication(split):
 def prespecified(split):
     rows = C.read(C.RUNS / f"prespecified_{split}.json") or []
     show(
-        "Table 8. Pre-specified differences",
+        "Pre-specified differences (p-values of Table 6)",
         ["Effect", "Student", "Estimate", "p (Holm)", "Pass", "Control", "Equivalent to zero"],
         [
             [
@@ -175,7 +174,7 @@ def controls(split):
     s = C.read(C.RUNS / f"controls/{split}_summary.json") or {"effects": {}}
     students = ("LS", "LS-nomem", "B-cardprompt", "B-cardprompt-free", "B-mem", "B-mem-free")
     show(
-        "Table 9. The six effects without external memory and with hidden options (*: 95% interval excludes zero)",
+        "Appendix C. The six effects without external memory and with hidden options (*: 95% interval excludes zero)",
         ["Effect", "LearnSim", "no memory", "B-cardprompt", "options hidden", "B-mem", "options hidden"],
         [[e, *(num(r.get(k), signed=True, star=True) for k in students)] for e, r in s["effects"].items()],
     )

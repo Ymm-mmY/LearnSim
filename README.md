@@ -53,7 +53,7 @@ from learnsim import LearnSimStudent
 
 student = LearnSimStudent(
     memory={"long": [{"id": "k1", "kc": "Calculate cube roots", "account": "...", "history": []}]},
-    sid="student-1",                               # students with different ids are sampled independently
+    sid="student-1",  # students with different ids are sampled independently
     cards={"forgetting": "F2", "revision": "W2"},  # all other cards keep their defaults
     personal={"forgetting": "Things I've learned properly stay with me."},  # optional, its own words
 )
@@ -62,8 +62,8 @@ student.end_session()
 student.advance(day=7)
 student.answer("What is the cube root of 216?\nA) 6\nB) 72", stem="What is the cube root of 216?")
 
-student.accounts()   # what the student now remembers, in its own words
-student.mem.audit    # every operation on its memory: which card asked for it, and whether it was allowed
+student.accounts()  # what the student now remembers, in its own words
+student.mem.audit  # every operation on its memory: which card asked for it, and whether it was allowed
 ```
 
 ## How it works

@@ -1,4 +1,4 @@
-"""How reliable are the judges? (Appendix "Judges and reliability", Table 6)
+"""How reliable are the judges? (Appendix B, "Judges")
 
   judges      whether a working applies M (judged) against the outcome read from the options, on the judged answers of
               RQ2; stance judgements against second raters with the same prompt, on 300 accounts of RQ1

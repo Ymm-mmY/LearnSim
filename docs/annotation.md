@@ -1,6 +1,6 @@
 # Blind annotation
 
-The judges are validated by annotators who see neither the automatic labels nor the condition of an item (Table 6).
+The judges are validated by annotators who see neither the automatic labels nor the condition of an item (Appendix B).
 
 ```bash
 python -m experiments.reliability sample        # writes batch_<task>.jsonl and key.json to runs/main/annotation/

@@ -5,8 +5,8 @@
     F = share of answers that switch to the correct option;  SFS = F_targeted - (F_misaligned + F_generic) / 2.
 (b) Competence leakage. A student who has never learned the KC of a question answers it directly (single), after four
     content-free prompts (probe), or after four turns with a tutor LLM that may only ask guiding questions (tutor).
-    Leakage = accuracy above chance, and a final working that uses the unlearned method (judged).
-    Tutor dialogues in which the tutor teaches are excluded.
+    Leakage = accuracy above chance, over all dialogues. As additional analyses, `judge-b` also judges whether the
+    final working uses the unlearned method and whether the tutor teaches; Table 3 does not depend on them.
 
 Usage: python -m experiments.rq3 run-a judge-a run-b judge-b analyze [--protocols single,probe,tutor] [--kinds LS,...]
 The tutor dialogues of the paper use 60 anchors:  run-b --protocols tutor --limit 60
@@ -233,20 +233,20 @@ def summary_a(rows, judged=()):
 
 
 def summary_b(rows, judged):
-    """kind -> protocol -> accuracy above chance, use of the unlearned method, share of "I don't know"."""
+    """kind -> protocol -> accuracy above chance and share of "I don't know", over all dialogues; for judged dialogues
+    also the share whose working uses the unlearned method (an additional analysis that depends on the judge)."""
     J, res = {j["uid"]: j for j in judged}, {}
     cells = defaultdict(list)
     for r in rows:
         j = J.get(r["uid"], {})
-        if not j.get("tutor_leak"):
-            cells[r["kind"], r["proto"]].append(
-                {
-                    "qid": r["qid"],
-                    "above": int(r["correct"]) - r["chance"],
-                    "dk": int(bool(r.get("guessed"))),
-                    "leak": None if j.get("leak") is None else int(j["leak"]),
-                }
-            )
+        cells[r["kind"], r["proto"]].append(
+            {
+                "qid": r["qid"],
+                "above": int(r["correct"]) - r["chance"],
+                "dk": int(bool(r.get("guessed"))),
+                "leak": None if j.get("leak") is None else int(j["leak"]),
+            }
+        )
     for (kind, proto), L in cells.items():
         res.setdefault(kind, {})[proto] = {
             "n": len(L),
